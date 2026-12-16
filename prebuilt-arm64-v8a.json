@@ -201,6 +201,11 @@
       "sha256": "ab16c793d5f28391b7cf438f128158f1855b64ec5bbf46dab935026c8d399b5f"
     },
     {
+      "file": "usr/lib/modules/android15-6.6/xhee2kvm.ko",
+      "source": "prebuilt",
+      "sha256": "17720c4378a29dcd8d898aa735aca38897aee45c327f144d2befd5e3e1df1056"
+    },
+    {
       "file": "usr/lib/modules/android16-6.12/gh-unmovable-gki-6.12.ko",
       "source": "prebuilt",
       "sha256": "358519615070152f2c560f7717784f2021937c848d702389f0f4910f7bb1f964"
@@ -219,6 +224,11 @@
       "file": "usr/lib/modules/android16-6.12/udmabuf-gki-6.12.ko",
       "source": "prebuilt",
       "sha256": "8cdb436b7e28fabab24848b06c5e2ada7d29c0dfe173ef1ae7f9cdc568b84c4e"
+    },
+    {
+      "file": "usr/lib/modules/android17-6.18/xhee2kvm.ko",
+      "source": "prebuilt",
+      "sha256": "83894106cbc04e2526ef0e26fda4a021c595331fa2eadddab129c9e4c798bb0a"
     },
     {
       "file": "usr/lib/modules/descr/gh_unmovable.html",
@@ -246,9 +256,14 @@
       "sha256": "75d4d4303f499b9cbe19a8d1434e3b4a63593fee5dec70d27884dbd7d8b151b3"
     },
     {
+      "file": "usr/lib/modules/descr/xhee2kvm.html",
+      "source": "prebuilt",
+      "sha256": "e588ea8a2ade4e7ace116766818355cfea1fa75855b748330915378089271cc7"
+    },
+    {
       "file": "usr/lib/modules/match.json",
       "source": "prebuilt",
-      "sha256": "f840d4408156d8d8f12462b18a76873adc74e8bcf890b3cdfc74d6bebde35af6"
+      "sha256": "ab8df6e2d97e9296e9797932bf26d82a88cf7c65aa9eba1742aa24f1c5e77317"
     },
     {
       "file": "usr/share/droidvm/agent/run.sh",
