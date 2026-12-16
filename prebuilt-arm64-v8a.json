@@ -3,27 +3,27 @@
     {
       "file": "bin/bridgedhcp",
       "source": "prebuilt",
-      "sha256": "0935311b4b806fa68195bf10eb647247920b333ac70d4a609cbf223ff82085ce"
+      "sha256": "ac11c6aa175f9438741517a47546d0c458dc6ffefb33e73753166aac4a8379fb"
     },
     {
       "file": "bin/gvswitch",
       "source": "prebuilt",
-      "sha256": "c4731710ea32c8a105b5af44d08a2fa72f32961d5e84f990e4b308b0bab80c58"
+      "sha256": "a0abe0eb9026594b644d1ef16e4ad2e30d0ea5d304b9f6e81db7efaf4ccaccb8"
     },
     {
       "file": "bin/lbx",
       "source": "prebuilt",
-      "sha256": "994977cb5277c5dfedf160d4ee12c671d443a956ef428b249ec2d1e6887b2768"
+      "sha256": "4f3b4a3ffaf23ec521d419e53c08022af48cfdcbe48ade6088296454539754bb"
     },
     {
       "file": "bin/netbox",
       "source": "prebuilt",
-      "sha256": "783d291cd11ddbc6414e8978687186c3d2010693049bb64209bd14f64eda03bc"
+      "sha256": "e7e69f452587dda08c1b15eb874ab7c29953bb5c539961b3d31c142b3399028b"
     },
     {
       "file": "bin/pbridge",
       "source": "prebuilt",
-      "sha256": "bd0d5b3b1ebca491962e12da3ef8b08a8b4ed9fed243deccd0f8bb43f52578de"
+      "sha256": "de4e45aad2beb77b8d64f54a333a4e037dc3bdb8f7e65292f129eec3e983ae55"
     },
     {
       "file": "usr/bin/busybox",
@@ -33,7 +33,7 @@
     {
       "file": "usr/bin/crosvm",
       "source": "prebuilt",
-      "sha256": "cd3693ba876720f7ab7c08e5d6358101336f3bbcdb3d7d4f324ac29274bf6a7b"
+      "sha256": "9f6267c9e299ea80ecbe5a29d2e993144063d082e44f0b9879b52dddd7a04cc5"
     },
     {
       "file": "usr/bin/magisk",
@@ -143,7 +143,7 @@
     {
       "file": "usr/lib/libvirglrenderer.so",
       "source": "prebuilt",
-      "sha256": "40b5edaa7c722b801b2b08d2f2d64fd55e56bebf62baec2dbb17e662a49f633d"
+      "sha256": "515e4fd412cfe33b7838f45d54a2eb97238c0283070e8d789479d81e1acf8cd7"
     },
     {
       "file": "usr/lib/libvncserver.so",
@@ -198,7 +198,7 @@
     {
       "file": "usr/lib/modules/android15-6.6/udmabuf-gki-6.6.ko",
       "source": "prebuilt",
-      "sha256": "7309744e943513305f0918f4b953a3d31ae12dece9847b8d8d178c5a969c8cf0"
+      "sha256": "ab16c793d5f28391b7cf438f128158f1855b64ec5bbf46dab935026c8d399b5f"
     },
     {
       "file": "usr/lib/modules/android16-6.12/gh-unmovable-gki-6.12.ko",
@@ -258,7 +258,7 @@
     {
       "file": "usr/share/droidvm/edk2-gunyah.fd",
       "source": "prebuilt",
-      "sha256": "21b9749d87541200d805473cc3257eb98801e9882228e9d64ecdeaf16ecef227"
+      "sha256": "17085f39895ed42c69fafdcc8c21a2d50a851ba798c45b42023d864e28ca8743"
     },
     {
       "file": "usr/share/droidvm/edk2-gunyah.vars.fd",
