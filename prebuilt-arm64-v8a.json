@@ -283,7 +283,7 @@
     {
       "file": "usr/share/droidvm/edk2-qemu.fd",
       "source": "prebuilt",
-      "sha256": "ca5800d2328d8f4ecea41a329a454b48acd62854a1c4ce20237f38a601a9a002"
+      "sha256": "6ae2ee9956501f26f0a3af76d1bf5ef5834d3c16eea31c3572d579111e6758ee"
     },
     {
       "file": "usr/share/droidvm/initramfs.img",
@@ -469,6 +469,11 @@
       "file": "usr/share/qemu/keymaps/tr",
       "source": "prebuilt",
       "sha256": "f59f8cc154f0dc8b45166b524b9c1e649ba027e39381aac286663ad2227ddce8"
+    },
+    {
+      "file": "usr/share/qemu/vgabios-ramfb.bin",
+      "source": "prebuilt",
+      "sha256": "7973e917c076474d41c8ced24d35b5b13a9e3b367cc5fbcd06db6e05977cc95d"
     }
   ]
 }
