@@ -18,7 +18,7 @@
     {
       "file": "bin/netbox",
       "source": "prebuilt",
-      "sha256": "e7e69f452587dda08c1b15eb874ab7c29953bb5c539961b3d31c142b3399028b"
+      "sha256": "a69cc67aed55574161097d6956bf06a01be8ba288aa9c00f60385f2f981e5d6d"
     },
     {
       "file": "bin/pbridge",
@@ -33,7 +33,7 @@
     {
       "file": "usr/bin/crosvm",
       "source": "prebuilt",
-      "sha256": "9f6267c9e299ea80ecbe5a29d2e993144063d082e44f0b9879b52dddd7a04cc5"
+      "sha256": "b323b853dc0ceecbf7737c84c59742693aff1be225863ccd631669cdfff6fa2f"
     },
     {
       "file": "usr/bin/magisk",
@@ -143,7 +143,7 @@
     {
       "file": "usr/lib/libvirglrenderer.so",
       "source": "prebuilt",
-      "sha256": "515e4fd412cfe33b7838f45d54a2eb97238c0283070e8d789479d81e1acf8cd7"
+      "sha256": "7f3a5b46901c5c7a87f6fb50a68f833b7735168adcf85426d812011dd2f38b84"
     },
     {
       "file": "usr/lib/libvncserver.so",
@@ -273,7 +273,7 @@
     {
       "file": "usr/share/droidvm/edk2-gunyah.fd",
       "source": "prebuilt",
-      "sha256": "17085f39895ed42c69fafdcc8c21a2d50a851ba798c45b42023d864e28ca8743"
+      "sha256": "6e958849a6f6fa420f04a662ec6ceccc5eb02fc7f8888137a65c19f2442d9776"
     },
     {
       "file": "usr/share/droidvm/edk2-gunyah.vars.fd",
