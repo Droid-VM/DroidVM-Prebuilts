@@ -71,6 +71,11 @@
       "sha256": "c897f9eecf9511db93bc4c0a290989f59b4c4fb37a1425e204573eccce10940d"
     },
     {
+      "file": "usr/bin/wintool",
+      "source": "prebuilt",
+      "sha256": "0200d027d10462914e3bea50f5ee0bb30babf3694d1f57c6d74584629052efca"
+    },
+    {
       "file": "usr/lib/android.hardware.graphics.common-V7-ndk.so",
       "source": "prebuilt",
       "sha256": "86694d140d27aa948039fe8a50db06f894511bfd0a4b8bdaf6403df13c82d459"
