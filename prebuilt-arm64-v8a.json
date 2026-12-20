@@ -8,7 +8,7 @@
     {
       "file": "bin/gvswitch",
       "source": "prebuilt",
-      "sha256": "a0abe0eb9026594b644d1ef16e4ad2e30d0ea5d304b9f6e81db7efaf4ccaccb8"
+      "sha256": "5ff232fde2479dc8e656fb6927e0a5215b063cbe7b46f1b434798ea93855134f"
     },
     {
       "file": "bin/lbx",
@@ -33,7 +33,7 @@
     {
       "file": "usr/bin/crosvm",
       "source": "prebuilt",
-      "sha256": "b323b853dc0ceecbf7737c84c59742693aff1be225863ccd631669cdfff6fa2f"
+      "sha256": "8c51eb7e44a69e4417dd0991cad0af3ff93511502e6f9eb2596e11de14ba676a"
     },
     {
       "file": "usr/bin/magisk",
@@ -88,7 +88,7 @@
     {
       "file": "usr/lib/libgfxstream_backend.so",
       "source": "prebuilt",
-      "sha256": "ed5395e443fb2b3f71f647e80e6f434e93b342b463ce841c9319903affedbf52"
+      "sha256": "6a9846bf0471e4fa3585b367ba99526b8b027bdef8089fe03a41e905884ec3c5"
     },
     {
       "file": "usr/lib/libgio-2.0.so",
@@ -283,7 +283,7 @@
     {
       "file": "usr/share/droidvm/edk2-gunyah.fd",
       "source": "prebuilt",
-      "sha256": "6e958849a6f6fa420f04a662ec6ceccc5eb02fc7f8888137a65c19f2442d9776"
+      "sha256": "91cefd838c874ceb89a33a87cbe8950c96c07a0453904671e64b6af80e92d368"
     },
     {
       "file": "usr/share/droidvm/edk2-gunyah.vars.fd",
