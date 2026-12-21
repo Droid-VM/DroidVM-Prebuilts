@@ -1,0 +1,384 @@
+{
+  "hash": [
+    {
+      "file": "usr/share/droidvm/windows-drivers/DroidVM_GPU_Test.cer",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "0d9bc9a6acf07e6224954249c2b26fa4b8ce61dd92e4bf4377450a2206bd7eb2"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/DroidVM_Test.cer",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "da88f450dbd881c91511c5b801295cd9cc0d3ca84ea9d3dc08eff9481eed64b3"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/DroidVM_VirtIO_Test.cer",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "522be7faa70ff4f663ad528fe726d2bd3c59ba479d70e22f6d3c9b9655ae6899"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/NetKVM/netkvm.cat",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "1beac745a917f3983101700ab381e928829d846c04ee89c2b81ef9436b4b211d"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/NetKVM/netkvm.inf",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "7f03e3f62df877498fd4f281bad27658fb1c904d5066b08a460f245e2259e16f"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/NetKVM/netkvm.sys",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "3da7c5699e39152f0e034281c5cf080ad103b6047281fc9fae5f75a7e6931e3d"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/NetKVM/netkvmp.exe",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "e25ea2cbcf188b23fa081a92a090adca4e5c286fcc90a81d8e25f34a3b5a44ba"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/droidvm-null/droidvm_null.cat",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "920045960c2dcaae7b2928fc742b81ce3f3f1f95395ba6486f753e930bfebf01"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/droidvm-null/droidvm_null.inf",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "6369a68c4aa3ea96a00f779498fce3acf1e9c22314c4d25fe7ab9bb3bb4935bb"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/droidvm-thermal/droidvm_thermal.cat",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "0d121f03523f71719da76767d9743f2512df95b1b6a083790d04836c8a5b928b"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/droidvm-thermal/droidvm_thermal.inf",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "7c2f857043f0166b1dcdc59b369377f2b736002b12a1b828270760da1eb2db02"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/droidvm-thermal/droidvm_thermal.sys",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "b46cf3f6a8cce15b357174a8790e801cacf6d209c8f96958b26396670e2b0a5c"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/pvmpower/pvmpower.cat",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "c7cff32d2c65e0687f739ba60b9f49c1d4e227fd7406a62940c2dfd5462f33de"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/pvmpower/pvmpower.inf",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "0a24b702f2a5fc6dfa493bce3691c53e71208f3745d41fe13c08bc7eb708d4cd"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/pvmpower/pvmpower.sys",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "e6b24deddb5678180b8f55c8fba25f959ba4e2829ea4ecccea634330f4fe1089"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/pvpanic/pvpanic.cat",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "45ffda0595c8022953760b24097116282319505f4a692207729dd7a42dee5c5c"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/pvpanic/pvpanic.inf",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "260aff5d24c145db40b265395775bea574384b8379edf884be48366d5b0f239a"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/pvpanic/pvpanic.sys",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "1f309f511c8b196ea1c8e42c10f0a10a0e278d7edf5f7920853173afbfc8890f"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/rdmapool/rdmapool.cat",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "418b3badfde81184ee073dc486e838bf6f061843d145c914d344e2b17f6f93ee"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/rdmapool/rdmapool.inf",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "145641245ec8b552656703d2545ac4ddf36c45d74029ae59fd4510e538beeb9b"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/rdmapool/rdmapool.sys",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "fb89298d121fd69f39b4a6ee5aac37f66db04af9ba5988d2d61b6f65bd4cf892"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/viofs/viofs.cat",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "6d709a7fcf23acac142be922f2e3d2b11ad441480eec09bc57d3016fba6364c1"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/viofs/viofs.inf",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "e7e9dcea0212ca51fa19036e70a4bb745bc7d0894d901b69977bce827fef3d4b"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/viofs/viofs.sys",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "8586153880dbbf534e0fea39664cdbedb4a0a885c2b24a3fea788aab70e75e73"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/viofs/virtiofs.exe",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "76064d2fc7ac457c2d81ae3a728c604a8f31ca07f4ed3805829216393dade7f9"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/vioinput/viohidkmdf.sys",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "b6e9b2fbf23680e37e26657565bcc2b082fdb71412ec0429ae7f65f15ce03973"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/vioinput/vioinput.cat",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "4bc44ba2f3662da147e10e5dbe9d1875c56be2128ba9ba1f074e84cef594c377"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/vioinput/vioinput.inf",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "b955583a860cf1a6e8200a4d31dc242a951ae04a026aec485b8286f9d34ad1d7"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/vioinput/vioinput.sys",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "b677ad1b58a3fe82d2279496ace31ad0c1ea2cc46e045d227085c308a43c2187"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/viorng/viorng.cat",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "781c98a367e568ab46669a862603798f84b54411198c12000d1efa4e427b8312"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/viorng/viorng.inf",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "3bd456cbade612534b99099898e08702e71e287e7c91c4592627e9449854c565"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/viorng/viorng.sys",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "37ed064b4fd1e6006d7822c394b0930d7f4eabcebb16952e0e4f786bab60cd01"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/viorng/viorngum.dll",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "aee7c99999f4fa2250ecc68b713ce21f4f085195715e1bec5217894b8ee588ba"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/vioscsi/vioscsi.cat",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "27ff574247b173c52c1afaff4936ca475be7d2e74bff31fbcdf0a14ab1f5c39c"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/vioscsi/vioscsi.inf",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "160c7b9dbaedb5f43bbf4345ab1c1a3f4236ff4c785b157ea9a8d0a0a0cb65cf"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/vioscsi/vioscsi.sys",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "8ca7729cbbee8797789dbd28abe8b7a872c4723c16098ceb0ca7d56f8fc72661"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/vioserial/vioser.cat",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "6c36ce02028b9236c777e2b75acdc7221126b0a3248c2c4af5722bfb22db99ee"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/vioserial/vioser.inf",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "61fdb210f7150feb0256ad859eac256f201ee067bdb364c35d05c9870f99a53d"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/vioserial/vioser.sys",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "5fa77baa9d5c63bd3baa917478240f4f91216778dac247e27b77dd80543ca67d"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/viosnd/viosnd.cat",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "ac4b95496b2902a46809c18f11291030c45c82c40001a281fd2fe8cc1ec932e6"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/viosnd/viosnd.inf",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "0d8d3e1e46d6e45672b8e8fbc6eaf266f1ffc481210860e7a42c2d1923849b39"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/viosnd/viosnd.sys",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "28972fd94ae1e995313697c60fdf9b02d10dd817f7ee362f86b978166b9d6c48"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/viosock/viosock.cat",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "7d21c7ab2a334eaa9dfe8886f0a1f0692c5bdb849cbc26a40fdcd24d04e3539e"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/viosock/viosock.inf",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "87b661de6f60f4c5252d90077c419cc8af2017d40f90989364fe79d4254518b7"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/viosock/viosock.sys",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "8a99ae4592f9eea3921c4e6a60a000bc27dc12ebcbd31b864ed7dd99fc5eac6a"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/viosock/viosocklib.dll",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "46d837dec0fabe586e04be0190a96517d30596fac473482fd3c3cceb65347831"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/viosock/viosockwspsvc.exe",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "ff06dfd7fbbeb05c027d11600dcdbbe633884bb81d287697a0943563b1aa95a3"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/viostor/viostor.cat",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "7c620d78e82bc469e5428e8fff1e1b10f35c9f80f404de7834447815fa1e38a3"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/viostor/viostor.inf",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "ed89f711ab34e6682a83d09c0b977dd3552f3bf85d007ec7051dd93a0cb5b60c"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/viostor/viostor.sys",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "e16604373eb7ca4ecff8ada0fe599c37f4a7444718651ca10e5b686804760222"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/virtio-gpu/droidvm_opengl.dll",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "b283960b43441c50bbe7a19cdaf36263a721534161c87c9107c870919b84e97a"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/virtio-gpu/droidvm_opengl_arm64.dll",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "b784708bceeecda77dbf04a729a60bb4bca15ad28356f530628f18250c1e242d"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/virtio-gpu/droidvm_opengl_arm64ec.dll",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "c7e42fa1db8351b394c4e99ea6153aa3f2b97ede341cdbfd51638b82ffec729e"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/virtio-gpu/droidvm_opengl_x86.dll",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "2e83ae210f6a09b8c1bef19fef0cc227c7805b9e3501a7bf4d474c54c411e74e"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/virtio-gpu/droidvm_vulkan.dll",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "07897090f898d9ec5b72a182aa32ab6e08f0a50907a0fd768843bb3728b1874a"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/virtio-gpu/droidvm_vulkan_arm64.dll",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "74a3ef076c1bb15300f9a6f458975b35139b349667a782b32ba1f645b65ddda2"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/virtio-gpu/droidvm_vulkan_arm64ec.dll",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "673ca7d0cffd453ff42b0847cecc88ba1710a3c46081e250d7534391f2fad7d5"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/virtio-gpu/droidvm_vulkan_x86.dll",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "c06127a2ad179d8de89198c28f77ea15c971a60272c70e7eabe1f3c80fe238ba"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/virtio-gpu/dx11um_virtio.dll",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "ce8e6e5e34f6191804943571a113cfa3f71ac8cbeb40efb777d054a8be6d386e"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/virtio-gpu/dx11um_virtio_arm64.dll",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "34a147c35bb098810a57c2e777859c0240c472390b0918f0b48fc334b92f46ca"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/virtio-gpu/dx11um_virtio_arm64ec.dll",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "4feec7edc6ba450844cca7ba1848a0cfaaec3dba889ae9ad9d7d78668feb95b3"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/virtio-gpu/dx11um_virtio_x86.dll",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "88f09371c7adf954029c827bd0786114b6837e7c449581728420d2e0335b2675"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/virtio-gpu/dx12um_virtio.dll",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "4bf5cd2e517c9446ab31d0df4ec5b28219c31febcc34cdb709a6c6f9c6013e44"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/virtio-gpu/dx12um_virtio_arm64.dll",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "8fb885cdb237a4b9df3655f221652a7187fe0b8a29c7ebb9478adfc6c8f6b277"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/virtio-gpu/dx12um_virtio_arm64ec.dll",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "f65b7169f41b59e2e64497701f1e30fc3bc81e05ce59e3dcf8c4e16ec2b063ae"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/virtio-gpu/dx12um_virtio_x86.dll",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "f89622301b4f6844326ab49ac509ea05815644cd657ea4bd349bc9ad5419a4dd"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/virtio-gpu/freedreno_icd.arm64x.json",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "d9b091a6590e135ab68bee3ffbbca1cf32b5f25784004e748422cb8e4accfd62"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/virtio-gpu/freedreno_icd.x86.json",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "e4cb0fb360bcc0c7caf42f8cabe6b3aba439bcc1e29c8c6fa0812fb727e3e0ab"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/virtio-gpu/virtio_wddm_rs.cat",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "31833fd4020a723fef361ce9b286765b2e188203775c1de04331caa597faf38c"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/virtio-gpu/virtio_wddm_rs.inf",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "141c0c06493581b575e37ddd7e8f0c404cd7130e94797c885fc4da36f4c8d016"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/virtio-gpu/virtio_wddm_rs.sys",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "ea42a9bb36cb20f0e0eafb2f65f5292044c18dca805fcab23dac075f2d315cbd"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/virtio-gpu/vulkan_freedreno.dll",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "a1ae18aac31a735e3a218fa74b7b734d3c77c71b8fde58ae80167e542f6c8a8d"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/virtio-gpu/vulkan_freedreno_arm64.dll",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "153e68f99d9a3ab1a98c9d77f373c56517500bc1269af568e88fb37af3032b5e"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/virtio-gpu/vulkan_freedreno_arm64ec.dll",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "50e8360cfff9f8d9a2821823d511e6ee8d15e70c23b2711621c110ab80af0acb"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/drivers/virtio-gpu/vulkan_freedreno_x86.dll",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "c023abb0984fb1f83d76a45b684742f9bf99525c08b6c484a2bb1992ffb15b6f"
+    },
+    {
+      "file": "usr/share/droidvm/windows-drivers/manifest.json",
+      "source": "prebuilt-windows-drivers",
+      "sha256": "f946bbf79e9669c0dc551f441a409f3beb94355321f123df7b9be822d0075124"
+    }
+  ]
+}
