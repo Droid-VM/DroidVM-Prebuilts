@@ -33,7 +33,7 @@
     {
       "file": "usr/bin/crosvm",
       "source": "prebuilt",
-      "sha256": "ad9c367712be173ab7316fd0f00d701bcee03fc4f1ecd375eb782df328282a8b"
+      "sha256": "644fda53c29e96369e5a56d45017f73f1f67b42cbe3d512f5ab3115e57c9338e"
     },
     {
       "file": "usr/bin/magisk",
@@ -73,7 +73,7 @@
     {
       "file": "usr/bin/wintool",
       "source": "prebuilt",
-      "sha256": "ad0ed14168f2bb7760eefde3ecb3db2133571bb60dc8685c85fcc72cf5bc5256"
+      "sha256": "270a541272802a33b9cebf3a5dc5932c9fea928f3565170b8db0939fa1b2cea2"
     },
     {
       "file": "usr/lib/android.hardware.graphics.common-V7-ndk.so",
