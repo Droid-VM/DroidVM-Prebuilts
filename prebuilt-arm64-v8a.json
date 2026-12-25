@@ -288,7 +288,7 @@
     {
       "file": "usr/share/droidvm/edk2-gunyah.fd",
       "source": "prebuilt",
-      "sha256": "966c4729c5dfb5b6fc3371f589a680bc76fa0d608c3bad86398f5a704c87fa32"
+      "sha256": "606bd495f2d2a05e18b2e1bd6b124208fab7454668b30668ab0b5d946177ac6f"
     },
     {
       "file": "usr/share/droidvm/edk2-gunyah.vars.fd",
