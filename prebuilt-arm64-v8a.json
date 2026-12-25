@@ -33,7 +33,7 @@
     {
       "file": "usr/bin/crosvm",
       "source": "prebuilt",
-      "sha256": "2d4e9fa2b9119beed41525f0c550ea842e70180c6a2587f94a213665d4af919f"
+      "sha256": "8573ce0ac0bd95525008c5ced5ddb6cef98fa76b8150496370170f8b2e9c0067"
     },
     {
       "file": "usr/bin/magisk",
@@ -288,7 +288,7 @@
     {
       "file": "usr/share/droidvm/edk2-gunyah.fd",
       "source": "prebuilt",
-      "sha256": "7e8b4429e5879a7b3d4c5c066b6bf9af056e6c0db45c966a4e889344bd89ea2e"
+      "sha256": "966c4729c5dfb5b6fc3371f589a680bc76fa0d608c3bad86398f5a704c87fa32"
     },
     {
       "file": "usr/share/droidvm/edk2-gunyah.vars.fd",
