@@ -23,7 +23,7 @@
     {
       "file": "bin/pbridge",
       "source": "prebuilt",
-      "sha256": "4a1fdef43874caae27edfe8e789e9dce503f9aabb4fdedb394b14bfde654b2cf"
+      "sha256": "9270a048de0f3fe378f9acdc71e018388608a29ab74fc74ac574ec05aa0141a1"
     },
     {
       "file": "usr/bin/busybox",
@@ -33,7 +33,7 @@
     {
       "file": "usr/bin/crosvm",
       "source": "prebuilt",
-      "sha256": "18c19c72d03bb5ab43a436338e8029f9dad64c81656d28c3d8ca440758985f05"
+      "sha256": "9eb0ed582efd0a6550f5c7742dc19bc25e2a4d9c1a35f713020167aece2cd772"
     },
     {
       "file": "usr/bin/magisk",
@@ -73,7 +73,7 @@
     {
       "file": "usr/bin/wintool",
       "source": "prebuilt",
-      "sha256": "a6a3b3672ea89c5b07923fdf23d2fed3ea566a0221ac87c7c666b8f89aca7f89"
+      "sha256": "57f803d89e3e8fb349517b2b2a79123ee649c49a9dd73b0e19a4aca2fa2fb067"
     },
     {
       "file": "usr/lib/android.hardware.graphics.common-V7-ndk.so",
@@ -288,7 +288,7 @@
     {
       "file": "usr/share/droidvm/edk2-gunyah.fd",
       "source": "prebuilt",
-      "sha256": "606bd495f2d2a05e18b2e1bd6b124208fab7454668b30668ab0b5d946177ac6f"
+      "sha256": "9484095b8d373a6f02daa91ac5ee8e157db2be9e426bb2ca2dbe7151dbd489ea"
     },
     {
       "file": "usr/share/droidvm/edk2-gunyah.vars.fd",
