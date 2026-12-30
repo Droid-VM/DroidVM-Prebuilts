@@ -23,7 +23,7 @@
     {
       "file": "bin/pbridge",
       "source": "prebuilt",
-      "sha256": "9270a048de0f3fe378f9acdc71e018388608a29ab74fc74ac574ec05aa0141a1"
+      "sha256": "e281dc4d8733b4cf99b0106d0009363e96ee92ab445f8feb23c8b35ddac61dd0"
     },
     {
       "file": "usr/bin/busybox",
